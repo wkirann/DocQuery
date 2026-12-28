@@ -1,5 +1,7 @@
 flask
 faiss-cpu
+numpy
 sentence-transformers
 pymupdf
 ollama>=0.4.0
+requests
